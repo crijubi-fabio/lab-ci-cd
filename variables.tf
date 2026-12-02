@@ -1,12 +1,12 @@
 variable "env" {
     type = string
-    default = "developer"
+    default = "Homol"
 }
 
 variable "vpc_name" {
     type = string
     default = "terraform-vpc"
-}
+}gi
 
 variable "pub_subnet_1a_name" {
     type = string
