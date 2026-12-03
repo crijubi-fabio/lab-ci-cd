@@ -6,7 +6,7 @@ variable "env" {
 variable "vpc_name" {
     type = string
     default = "terraform-vpc"
-}gi
+}
 
 variable "pub_subnet_1a_name" {
     type = string
