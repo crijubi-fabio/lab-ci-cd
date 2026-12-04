@@ -1,4 +1,4 @@
-env                = "dev"
+env                = "fabio-luis"
 vpc_name           = "terraform_vpc"
 pub_subnet_1a_name = "tf_public_subnet_1a"
 pub_subnet_1c_name = "tf_public_subnet_1c"
